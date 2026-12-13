@@ -1,0 +1,11 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+DBDECK PCB,PCB,1,4.00,4.00,https://jlcpcb.com/,JLCPCB,Grant,
+PCB Shipping to Kenya,Shipping,1,8.62,8.62,https://jlcpcb.com/,JLCPCB,Grant,
+Seeed Studio XIAO RP2040,Part,1,11.62,11.62,https://www.aliexpress.com/item/1005013567498077.html,AliExpress,Grant,
+3-Pin MX Switches (10 pcs),Part,1,5.57,5.57,https://www.aliexpress.com/item/32849931151.html,AliExpress,Grant,
+DSA 1U Keycaps (10 pcs),Part,1,5.66,5.66,https://www.aliexpress.com/item/1005010720096151.html,AliExpress,Grant,
+EC11 20mm Rotary Encoders (3 pcs),Part,1,6.53,6.53,https://www.aliexpress.com/item/1005013183803219.html,AliExpress,Grant,
+SK6812 3535 RGB LEDs (10 pcs),Part,1,5.52,5.52,https://www.aliexpress.com/item/32666691387.html,AliExpress,Grant,
+3D-Printed Case & Top Plate,3D printed,1,0.00,0.00,,Printing Legion,Grant,Hack Club Printing Legion
+M3 Screws,Part,4,0.00,0.00,,Already own,Already own,Already own
+Total,,,,47.52,,,,
