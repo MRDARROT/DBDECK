@@ -6,16 +6,19 @@ DBDECK is my custom macropad built to make  laptop shortcuts easier and boost my
 
 ## whats on it?
 
-1)  6 mechanical keys mapped to customizable shortcuts like Undo  Screen Snip , and File Explorer (Win + E).
-2)  2 rotary encoders for adjusting volume and RGB brightness.
-3)  2NeoPixel RGB LEDs that light up the top bar of the case to style your desk!
+i)  6 mechanical keys mapped to customizable shortcuts like Undo  Screen Snip , and File Explorer (Win + E).
+ii)  2 rotary encoders for adjusting volume and RGB brightness.
+iii)  2NeoPixel RGB LEDs that light up the top bar of the case to style your desk!
 
 
 ## components 
-1 Seeed Studio XIAO RP2040 (U1) — microcontroller
-6 Cherry MX mechanical switches 
-2EC11 20 mm vertical rotary encoders
-2 SK6812 MINI (3535 4-pin) RGB LEDs 
+i) 1 Seeed Studio XIAO RP2040 (U1) — microcontroller
+
+ii) 6 Cherry MX mechanical switches 
+
+iii) 2EC11 20 mm vertical rotary encoders
+
+iv) 2 SK6812 MINI (3535 4-pin) RGB LEDs 
 
 
 ## CAD
