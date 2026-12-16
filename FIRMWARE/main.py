@@ -26,7 +26,7 @@ keyboard.matrix = KeysScanner(
 
 
 
-keyboard.extensions.append(MediaKeys()) #adds volume control
+
 
 #this are our actual shortcuts eg copy or paste 
 keyboard.keymap = [
@@ -47,6 +47,7 @@ rgb = RGB(
     animation_mode=AnimationModes.SWIRL,
 )
 keyboard.extensions.append(rgb)
+keyboard.extensions.append(MediaKeys()) #adds volume control!!
 
 
 #makes the encoder handler/reader
