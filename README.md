@@ -7,7 +7,9 @@ DBDECK is my custom macropad built to make  laptop shortcuts easier and boost my
 ## whats on it?
 
 i)  6 mechanical keys mapped to customizable shortcuts like Undo  Screen Snip , and File Explorer (Win + E).
+
 ii)  2 rotary encoders for adjusting volume and RGB brightness.
+
 iii)  2NeoPixel RGB LEDs that light up the top bar of the case to style your desk!
 
 
