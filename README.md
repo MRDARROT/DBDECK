@@ -44,8 +44,13 @@ DBDECK runs KMK (CircuitPython) in main.py. Its simple and supports everything o
 ## BOM 
 All the parts and pricing ($47.52 total incl shipping) in [BOM.csv](https://github.com/MRDARROT/DBDECK/blob/main/BOM.csv)
 
-## AI Disclosure
-I used AI as a helper during this project, not as the designer. Specifically, it helped me debug KiCad and fusion  errors, find menus and settings in KiCad and fusion when i began and  troubleshoot my KMK firmware code . The CAD and PCB were fully designed by me, and I wrote most of the code myself. 
+AI Disclosure:
+I used AI as a helper not as the designer. It helped me debug KiCad and
+Fusion errors and find menus and settings when I was starting out. for the
+KMK firmware, I wrote the keys RGB and overall structure myself then used
+Gemini to check for typos like capitalisation and syntax  and to help me
+fix the rotary encoder setup, including a missing MediaKeys extension.
+The CAD and PCB were designed by me.
 
 
 
