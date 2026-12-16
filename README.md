@@ -2,7 +2,7 @@
 <img width="1366" height="555" alt="image" src="https://github.com/user-attachments/assets/1d1e6636-7022-41c1-aa32-11ab3f7a41f9" />
 
 
-DBDECK is my custom macropad built to make  laptop shortcuts easier and boost my daily productivity, and double as a satisfying desk fidget toy lol all while teaching me CAD and PCB design from scratch.
+DBDECK is my custom macropad built to make  laptop shortcuts easier and boost my daily productivity, and double as a satisfying desk fidget toy lol! all while teaching me CAD and PCB design from scratch.
 
 ## whats on it?
 
