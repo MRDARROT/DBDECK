@@ -4,13 +4,19 @@
 
 DBDECK is my custom macropad built to make  laptop shortcuts easier and boost my daily productivity, and double as a satisfying desk fidget toy lol! all while teaching me CAD and PCB design from scratch.
 
-## what everything does
+## Keymap & Controls
 
-i)  6 mechanical keys mapped to customizable shortcuts like Undo  Screen Snip , and File Explorer (Win + E).
+| Control | Action | Shortcut / Mode |
+| --- | --- | --- |
+| SW1 | Copy | `Ctrl+C` |
+| SW2 | Paste | `Ctrl+V` |
+| SW3 | Undo | `Ctrl+Z` |
+| SW4 | Screenshot | `Win+Shift+S` |
+| SW5 | File Explorer | `Win+E` |
+| SW6 | Mute | Mute key |
+| Encoder 1 (SW7) | Volume | Up / Down |
+| Encoder 2 (SW8) | RGB Brightness | Up / Down |
 
-ii)  2 rotary encoders for adjusting volume and RGB brightness.
-
-iii)  2NeoPixel RGB LEDs that light up the top bar of the case to style your desk!
 
 
 ## components 
