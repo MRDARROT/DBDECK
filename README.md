@@ -4,7 +4,7 @@
 
 DBDECK is my custom macropad built to make  laptop shortcuts easier and boost my daily productivity, and double as a satisfying desk fidget toy lol! all while teaching me CAD and PCB design from scratch.
 
-## whats on it?
+## what everything does
 
 i)  6 mechanical keys mapped to customizable shortcuts like Undo  Screen Snip , and File Explorer (Win + E).
 
