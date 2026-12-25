@@ -3,7 +3,7 @@ title: "DBDECK"
 github: "https://github.com/MRDARROT/DBDECK"
 description: "DBDECK is my custom macropad built to make laptop shortcuts easier and boost my daily productivity, and double as a satisfying desk fidget toy lol! all while teaching me CAD and PCB design from scratch.."
 created_at: "2026-12-03"
-total_time: "12h 12m"
+total_time: "12h 18m"
 ---
 
 # December 3, 2026: Setting up [Kicad ]and [OPL kicad library]
@@ -125,3 +125,12 @@ I added a Keymap & Controls table to README.md listing every key and knob action
 ![](https://fabricate.hackclub-assets.com/3b3cde14f20257382f03f7ee8390ed288f6a9aaf80b983ea91872797df736d38/image-png/image.png)
 
 **Total time spent: 12m**
+
+# December 25, 2026: rechecked the drill files
+<!-- fabricate:entry 7736 -->
+
+Went to ki cad to get the drill files of the pcb since i thought somehow i hadnt uploaded them then i generated the 2 drill files and before i exported into git hub i checked the original files i exported and found out they were there. So im guessing the reviewer somehow missed them or it was the naming? so i just uploaded the 2 files so the reviewer sees them and the check passes. WHEN I STARTED THIS PROJECT IT WAS ORIGINALLY NAMED MY FIRST HACKPAD PROJECT THEN I RENAMED IT TO DBDCK
+![](https://fabricate.hackclub-assets.com/fe9673869213532338373e0791bf8a6c41553d546dfe8ef65841b7b273166312/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/4d4ce538d95ac8e47d92e982fff1270029ae0f49b6c6feedfc17d95abede8ea8/image-png/image.png)
+
+**Total time spent: 6m**
